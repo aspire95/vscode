@@ -1,0 +1,28 @@
+code 1 : Implementation of Multithreading with OpenMP in C++
+code 2 : Demonstration of Correct and Incorrect Parallelization Using OpenMP in C++ and use of critical section for race condition
+code 3 : Comparison of Parallel and Parallel For Constructs Using OpenMP in C++ and print hello world.
+code 4 : High-Throughput Vector-Scalar Addition Using OpenMP Static Scheduling (C++)
+code 5 : Adaptive Work Distribution — Vector-Scalar Addition with OpenMP dynamic Scheduling (C++)
+code 6 : Parallel Family Listing with OpenMP Thread Mapping (C++)
+code 7 : give cpp code, explain in detail and title of code unique
+code 8 : Parallel Multiplication Demonstration using firstprivate and Thread Synchronization with OpenMP in C++
+code 9 : Demonstration of the lastprivate Clause in OpenMP for Loop Variable Persistence (C++)
+code 10 : Performance Comparison of Serial, Static, and Dynamic Scheduling in Parallel Matrix Multiplication using OpenMP (C++)
+code 11 : Parallel Printing of Number Series using OpenMP Sections in C++
+code 12 : Performance Comparison of Unsynchronized, Critical, and Atomic Operations in Parallel Summation using OpenMP (C++)
+code 13 : Performance Comparison of Serial vs Parallel Summation using OpenMP Reduction in C++
+code 14 : Parallel Estimation of Pi using Numerical Integration and OpenMP Reduction in C++
+code 15 : Parallel Counter Update Demonstration using OpenMP with and without Synchronization in C++
+code 16 : Comparison of Atomic and Critical Synchronization for Parallel Summation using OpenMP in C++
+code 17 : Barrier Synchronization using OpenMP in C++
+code 18 : Ordered vs Unordered Parallel Loop Execution in OpenMP
+code 19 : Parallel Display of Family Members Using OpenMP Threads
+code 20 : Parallel Sections Execution Using OpenMP
+code 21 : Parallel Matrix Addition Using OpenMP
+code 22 : Parallel vs Serial Matrix Multiplication using OpenMP (Dynamic Memory Allocation)
+code 23 : Parallel vs Serial Vector Dot Product using OpenMP Reduction and Trigonometric Computation
+
+mpi 1 : MPI Hello World — Display Process Rank and Total Processes in C++
+mpi 2 : Point-to-Point Communication between Two MPI Processes (Send & Receive Example)
+mpi 3 : Ring Communication between MPI Processes (Send & Receive Pattern)
+mpi 4 : MPI Array Summation Using Two Processes (Divide and Conquer)
